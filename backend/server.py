@@ -578,8 +578,8 @@ async def add_bulk_condition_data(data: dict):
             motor = reading.get("motor")
             severity = 0
             def _evaluate(value, normal, warning):
-                if warning > 0 and value >= warning: return 2
-                if normal > 0 and value >= normal: return 1
+                if warning > 0 and value > warning: return 2
+                if normal > 0 and value > normal: return 1
                 return 0
             if reading.get("current"):
                 severity = max(severity, _evaluate(float(reading.get("current")), float(reading.get("normal_current", 0)), float(reading.get("warning_current", 0))))
@@ -628,9 +628,9 @@ async def add_bulk_condition_data(data: dict):
 @api_router.post("/condition-monitoring")
 async def add_condition_data(data: ConditionMonitoringCreate):
     status = "OK"
-    if data.warning_current > 0 and data.current >= data.warning_current:
+    if data.warning_current > 0 and data.current > data.warning_current:
         status = "Alarm"
-    elif data.normal_current > 0 and data.current >= data.normal_current:
+    elif data.normal_current > 0 and data.current > data.normal_current:
         status = "Warning"
     timestamp = datetime.now(IST)
     photo_url = ""

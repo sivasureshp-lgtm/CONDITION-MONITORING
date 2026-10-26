@@ -331,7 +331,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
@@ -434,8 +434,8 @@
               "warning_current": 4
             },
             "Sec1 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec1 Takeout": {
               "normal_current": 4,
@@ -450,8 +450,8 @@
               "warning_current": 3
             },
             "Sec2 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec2 Takeout": {
               "normal_current": 4,
@@ -466,8 +466,8 @@
               "warning_current": 3
             },
             "Sec3 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec3 Takeout": {
               "normal_current": 4,
@@ -482,8 +482,8 @@
               "warning_current": 3
             },
             "Sec4 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec4 Takeout": {
               "normal_current": 4,
@@ -498,8 +498,8 @@
               "warning_current": 3
             },
             "Sec5 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec5 Takeout": {
               "normal_current": 4,
@@ -514,8 +514,8 @@
               "warning_current": 3
             },
             "Sec6 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec6 Takeout": {
               "normal_current": 4,
@@ -530,8 +530,8 @@
               "warning_current": 3
             },
             "Sec7 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec7 Takeout": {
               "normal_current": 4,
@@ -546,8 +546,8 @@
               "warning_current": 3
             },
             "Sec8 Invert": {
-              "normal_current": 3,
-              "warning_current": 4
+              "normal_current": 5,
+              "warning_current": 6
             },
             "Sec8 Takeout": {
               "normal_current": 4,
@@ -1415,7 +1415,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
@@ -1467,7 +1467,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
@@ -1704,7 +1704,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
@@ -1768,7 +1768,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
@@ -1822,7 +1822,7 @@
             },
             "Feeder": {
               "normal_current": 5.5,
-              "warning_current": 6.5,
+              "warning_current": 6,
               "normal_temperature": 60,
               "warning_temperature": 70
             },
