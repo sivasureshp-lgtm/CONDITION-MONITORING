@@ -602,7 +602,10 @@
             "Sec7 Pusher Finger",
             "Sec8 Takeout",
             "Sec8 Pusher Arm",
-            "Sec8 Pusher Finger"
+            "Sec8 Pusher Finger",
+            "Stacker X",
+            "Stacker Y",
+            "Stacker Z"
           ],
           "parameters": [
             "current"
@@ -739,6 +742,18 @@
             "Sec8 Pusher Finger": {
               "normal_current": 2,
               "warning_current": 3
+            },
+            "Stacker X": {
+              "normal_current": 2,
+              "warning_current": 3
+            },
+            "Stacker Y": {
+              "normal_current": 2,
+              "warning_current": 3
+            },
+            "Stacker Z": {
+              "normal_current": 5,
+              "warning_current": 6
             }
           }
         },
@@ -1869,7 +1884,7 @@
   },
   "parameter_units": {
     "current": "A",
-    "temperature": "\u00b0C",
-    "i2t": "A\u00b2s"
+    "temperature": "°C",
+    "i2t": "A²s"
   }
 }
